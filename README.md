@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # Restaurant Website Design
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# The-Ring-Restaurant
+>>>>>>> 6271f3674caff668d2b98f560be93b3ec8ec31a4
